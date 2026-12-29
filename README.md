@@ -7,7 +7,7 @@
 | 目录 | 说明 |
 | --- | --- |
 | `balance_car/` | 平衡车主工程：姿态采集、编码器测速、直立/速度/转向 PID、电机驱动 |
-| `pid_tuner/` | PID 调参板工程：OLED 显示参数、旋钮/按键调参、电位器采集，串口向下位机下发参数 |
+| `controller/` | PID 调参板工程：OLED 显示参数、旋钮/按键调参、电位器采集，串口向下位机下发参数 |
 
 ## 硬件平台
 
@@ -44,7 +44,7 @@
 - 编码器速度环闭环修正漂移，串级结构输出到左右电机；
 - 串口支持在线调参（Kp / Ki / Kd）与目标角度、转向角下发。
 
-## pid_tuner PID 调参板工程
+## controller PID 调参板工程
 
 ### 外设分配
 
@@ -88,7 +88,7 @@ stm32-balance-car/
 │   ├── Middlewares/         # FreeRTOS
 │   ├── balance_car.ioc     # CubeMX 配置
 │   └── STM32F103C8TX_FLASH.ld
-├── pid_tuner/              # PID 调参板工程
+├── controller/             # PID 调参板工程
 │   ├── Core/
 │   ├── Drivers/
 │   ├── Middlewares/
@@ -100,6 +100,6 @@ stm32-balance-car/
 
 ## 编译说明
 
-1. 用 STM32CubeIDE 分别导入 `balance_car/`、`pid_tuner/` 两个工程；
+1. 用 STM32CubeIDE 分别导入 `balance_car/`、`controller/` 两个工程；
 2. 保持 `Drivers/`、`Middlewares/` 目录与 CubeMX 生成结构一致，直接编译下载即可；
 3. 仓库已通过 `.gitignore` 排除 `Debug/` 及 `.o/.elf/.map` 等编译中间产物。
