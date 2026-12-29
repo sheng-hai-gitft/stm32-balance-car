@@ -9,6 +9,11 @@
 | `balance_car/` | 平衡车主工程：姿态采集、编码器测速、直立/速度/转向 PID、电机驱动 |
 | `controller/` | PID 调参板工程：OLED 显示参数、旋钮/按键调参、电位器采集，串口向下位机下发参数 |
 
+## 主函数源码
+
+- [平衡车主工程 `main.c`](https://github.com/sheng-hai-gitft/stm32-balance-car/blob/main/balance_car/Core/Src/main.c)
+- [控制器 `main.c`](https://github.com/sheng-hai-gitft/stm32-balance-car/blob/main/controller/Core/Src/main.c)
+
 ## 硬件平台
 
 - 主控：STM32F103C8T6（LQFP48，72 MHz）
