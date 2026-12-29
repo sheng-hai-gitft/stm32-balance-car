@@ -15,6 +15,10 @@
 - 开发环境：STM32CubeIDE（GCC 工具链）
 - 实时系统：FreeRTOS（CMSIS-RTOS V2）
 
+## 器材清单
+
+整车器材明细见 [BOM.md](./BOM.md)，含主控板、R21 平衡小车底盘、DC-DC 降压模块、12V 电源模块、HC-05 蓝牙模块与电机驱动板。
+
 ## balance_car 平衡车主工程
 
 ### 外设分配
@@ -90,6 +94,7 @@ stm32-balance-car/
 │   ├── Middlewares/
 │   ├── pid.ioc
 │   └── STM32F103C8TX_FLASH.ld
+├── BOM.md                  # 器材清单
 └── README.md
 ```
 
