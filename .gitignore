@@ -1,0 +1,18 @@
+# ---- 编译输出（STM32CubeIDE / GCC）----
+Debug/
+**/Debug/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.cyclo
+*.su
+*.hex
+*.bin
+*.lauch
+
+# ---- IDE / 工具 ----
+.devkit/
+.eide/
+.vs/
